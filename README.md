@@ -1,6 +1,6 @@
-<div align="center">
+﻿<div align="center">
 
-<h1><img src="media/alma-wave-128.png" width="64" height="64" align="absmiddle" alt="Alma waving hello"> Meet Alma</h1>
+<h1><img src="media/alma-hop.png" width="64" height="64" align="absmiddle" alt="Alma waving hello"> Meet Alma</h1>
 
 **A friendly AI assistant for a health app's website, in three languages.**
 Alma answers questions about Honolia in Spanish, English and Portuguese, using only the website's own approved information, and keeps patient data out of the chat.
